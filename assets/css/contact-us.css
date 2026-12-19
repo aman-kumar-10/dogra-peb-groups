@@ -1,0 +1,854 @@
+/* ==========================================================================
+   CONTACT US PAGE — TEAM, OFFICIAL DETAILS & ASSOCIATED NETWORK
+   Matches Dogra PEB Groups Design System (assets/css/style.css)
+   Safe to keep linked separately or paste at the end of assets/css/style.css
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. CONTACT HERO BANNER ENHANCEMENTS (DESKTOP & MOBILE-FIRST)
+   -------------------------------------------------------------------------- */
+.hero.contact .hero-content {
+    max-width: 860px;
+}
+
+.hero-eyebrow-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.42rem 1.1rem;
+    margin-bottom: 1.15rem;
+    border-radius: var(--radius-full);
+    background: rgba(255, 106, 0, 0.16);
+    border: 1px solid rgba(255, 106, 0, 0.42);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #FFA142;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.hero.contact .hero-lead {
+    margin-bottom: 1.85rem;
+    max-width: 720px;
+}
+
+.hero-btns--contact {
+    margin-bottom: 1.65rem;
+    gap: 0.85rem;
+}
+
+.hero-whatsapp-btn {
+    background: #16A34A;
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 4px 18px rgba(22, 163, 74, 0.35);
+}
+
+.hero-whatsapp-btn:hover {
+    background: #15803D;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(22, 163, 74, 0.48);
+}
+
+.hero-quick-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.hero-meta-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.42rem 0.95rem;
+    border-radius: var(--radius-full);
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: #E2E8F0;
+    font-size: 0.84rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.hero-meta-pill i {
+    color: var(--color-accent-light);
+    font-size: 0.82rem;
+}
+
+/* --------------------------------------------------------------------------
+   1. WELCOME & TEAM SECTION
+   -------------------------------------------------------------------------- */
+.contact-team-section {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-bg);
+    padding: 5.5rem 0;
+}
+
+.contact-team-section::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -8%;
+    width: 460px;
+    height: 460px;
+    background: radial-gradient(circle, rgba(255, 106, 0, 0.1) 0%, transparent 70%);
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.contact-team-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.contact-welcome-box {
+    max-width: 860px;
+    margin: -2rem auto 3.5rem;
+    text-align: center;
+}
+
+.contact-welcome-box p {
+    font-size: 1.06rem;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+    margin-bottom: 0.9rem;
+}
+
+.contact-welcome-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* 3-Column Team Grid */
+.contact-team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+    align-items: stretch;
+}
+
+.team-member-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.82) 100%);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid var(--glass-border-light-card);
+    border-radius: var(--radius-xl);
+    padding: 2.15rem 1.85rem;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    transition: all var(--transition-smooth);
+    height: 100%;
+}
+
+.team-member-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-accent);
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.team-member-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255, 106, 0, 0.4);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.team-member-card:hover::before {
+    opacity: 1;
+}
+
+.team-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.35rem;
+}
+
+.team-card-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: rgba(255, 106, 0, 0.12);
+    color: var(--color-accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    box-shadow: 0 4px 14px rgba(255, 106, 0, 0.16);
+    transition: all var(--transition-smooth);
+    flex-shrink: 0;
+}
+
+.team-member-card:hover .team-card-icon {
+    background: var(--gradient-accent);
+    color: #FFFFFF;
+    transform: scale(1.08) rotate(5deg);
+    box-shadow: 0 8px 24px rgba(255, 106, 0, 0.4);
+}
+
+.team-card-number {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--color-accent-dark);
+    background: rgba(255, 106, 0, 0.1);
+    border: 1px solid rgba(255, 106, 0, 0.25);
+    padding: 0.3rem 0.7rem;
+    border-radius: var(--radius-full);
+}
+
+.team-member-name {
+    font-size: 1.32rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 0.4rem;
+    line-height: 1.28;
+}
+
+.team-member-role {
+    font-size: 0.94rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    line-height: 1.55;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+    flex-grow: 1;
+}
+
+.team-contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-top: auto;
+}
+
+.team-contact-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.team-phone-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+}
+
+.team-contact-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--color-text-muted);
+}
+
+.team-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.65rem;
+    padding: 0.7rem 1rem;
+    border-radius: var(--radius);
+    background: var(--color-bg-alt);
+    border: 1px solid rgba(226, 232, 240, 0.95);
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+    font-variant-numeric: tabular-nums;
+    transition: all var(--transition-fast);
+}
+
+.team-action-btn--compact {
+    justify-content: center;
+    gap: 0.35rem;
+    padding: 0.7rem 0.5rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.team-action-btn--compact i {
+    font-size: 0.82rem !important;
+    width: auto !important;
+    flex-shrink: 0;
+}
+
+.team-action-btn i {
+    color: var(--color-accent);
+    font-size: 0.98rem;
+    width: 18px;
+    text-align: center;
+    transition: color var(--transition-fast);
+}
+
+.team-action-btn:hover {
+    background: var(--gradient-accent);
+    border-color: transparent;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 106, 0, 0.28);
+}
+
+.team-action-btn:hover i {
+    color: #FFFFFF;
+}
+
+.team-action-btn.whatsapp-btn {
+    background: rgba(22, 163, 74, 0.08);
+    border-color: rgba(22, 163, 74, 0.24);
+    color: #166534;
+}
+
+.team-action-btn.whatsapp-btn i {
+    color: #16A34A;
+}
+
+.team-action-btn.whatsapp-btn:hover {
+    background: #16A34A;
+    border-color: transparent;
+    color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(22, 163, 74, 0.3);
+}
+
+.team-action-btn.whatsapp-btn:hover i {
+    color: #FFFFFF;
+}
+
+/* --------------------------------------------------------------------------
+   2. OFFICIAL CONTACT DETAILS CARD (LEFT COLUMN IN #contact)
+   -------------------------------------------------------------------------- */
+.official-details-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.84) 100%);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid rgba(255, 255, 255, 0.95);
+    border-radius: var(--radius-xl);
+    padding: 2.5rem 2.25rem;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.official-details-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-accent);
+}
+
+.official-details-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.official-details-header-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(255, 106, 0, 0.12);
+    color: var(--color-accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    flex-shrink: 0;
+}
+
+.official-details-header h3 {
+    font-size: 1.38rem;
+    color: var(--color-primary);
+    margin-bottom: 0.2rem;
+}
+
+.official-details-header p {
+    font-size: 0.88rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+}
+
+.official-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.official-detail-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 0.95rem 1.05rem;
+    background: rgba(248, 250, 252, 0.9);
+    border: 1px solid rgba(226, 232, 240, 0.85);
+    border-radius: var(--radius);
+    transition: all var(--transition-fast);
+}
+
+.official-detail-row:hover {
+    background: #FFFFFF;
+    border-color: rgba(255, 106, 0, 0.35);
+    transform: translateX(4px);
+    box-shadow: var(--shadow-sm);
+}
+
+.official-detail-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background: rgba(255, 106, 0, 0.1);
+    color: var(--color-accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+.official-detail-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.official-detail-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-accent-dark);
+    margin-bottom: 0.25rem;
+}
+
+.official-detail-value {
+    font-size: 0.97rem;
+    font-weight: 500;
+    color: var(--color-primary);
+    line-height: 1.6;
+    word-break: break-word;
+}
+
+.official-detail-value strong {
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.official-detail-value a {
+    color: var(--color-primary);
+    font-weight: 600;
+    transition: color var(--transition-fast);
+}
+
+.official-detail-value a:hover {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+.gstin-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.3rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--color-primary);
+    color: #FFFFFF;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.official-hours-note {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.official-hours-note i {
+    color: var(--color-accent);
+    font-size: 1.05rem;
+}
+
+/* --------------------------------------------------------------------------
+   3. ASSOCIATED BUSINESS NETWORK SECTION
+   -------------------------------------------------------------------------- */
+.network-section {
+    padding: 5.5rem 0;
+    background: var(--color-bg-alt);
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    position: relative;
+    overflow: hidden;
+}
+
+.network-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.network-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.84) 100%);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1.5px solid rgba(255, 255, 255, 0.95);
+    border-radius: var(--radius-xl);
+    padding: 2.35rem 2.1rem;
+    box-shadow: var(--shadow-card);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    transition: all var(--transition-smooth);
+}
+
+.network-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-accent);
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.network-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255, 106, 0, 0.4);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.network-card:hover::before {
+    opacity: 1;
+}
+
+.network-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.network-region-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.38rem 0.95rem;
+    border-radius: var(--radius-full);
+    background: rgba(255, 106, 0, 0.1);
+    border: 1px solid rgba(255, 106, 0, 0.25);
+    color: var(--color-accent-dark);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.network-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.06);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    transition: all var(--transition-smooth);
+    flex-shrink: 0;
+}
+
+.network-card:hover .network-card-icon {
+    background: var(--gradient-accent);
+    color: #FFFFFF;
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(255, 106, 0, 0.32);
+}
+
+.network-card-subtitle {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 0.25rem;
+}
+
+.network-firm-name {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    letter-spacing: -0.01em;
+    margin-bottom: 0;
+}
+
+.network-gstin-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.4rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.network-gstin-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   4. MAP ACTION BUTTONS ROW
+   -------------------------------------------------------------------------- */
+.map-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* --------------------------------------------------------------------------
+   5. LET'S CONNECT CTA ENHANCEMENTS
+   -------------------------------------------------------------------------- */
+.connect-cta-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.42rem 1.15rem;
+    border-radius: var(--radius-full);
+    background: rgba(255, 106, 0, 0.16);
+    border: 1px solid rgba(255, 106, 0, 0.4);
+    color: #FFA142;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+}
+
+.connect-cta-copy {
+    color: #E2E8F0 !important;
+    font-size: 1.12rem !important;
+    line-height: 1.75 !important;
+    margin-bottom: 1rem !important;
+    max-width: 780px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.connect-cta-copy.last {
+    margin-bottom: 2.25rem !important;
+}
+
+.connect-cta-signoff {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #FFFFFF;
+}
+
+.connect-cta-signoff span {
+    color: var(--color-accent-light);
+}
+
+/* --------------------------------------------------------------------------
+   6. RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    .contact-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-team-grid .team-member-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 520px;
+        width: 100%;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero.contact {
+        min-height: auto;
+        padding: 6.75rem 0 3.25rem;
+    }
+
+    .hero.contact::before {
+        background:
+            linear-gradient(180deg, rgba(11, 15, 25, 0.82) 0%, rgba(11, 15, 25, 0.68) 48%, rgba(11, 15, 25, 0.94) 100%),
+            radial-gradient(circle at 20% 25%, rgba(255, 106, 0, 0.2) 0%, transparent 62%);
+    }
+
+    .hero.contact h1 {
+        font-size: clamp(1.85rem, 6.8vw, 2.35rem);
+        line-height: 1.16;
+        margin-bottom: 0.85rem;
+    }
+
+    .hero.contact .hero-lead {
+        font-size: 0.96rem;
+        line-height: 1.6;
+        margin-bottom: 1.45rem;
+    }
+
+    .hero-eyebrow-badge {
+        font-size: 0.74rem;
+        padding: 0.36rem 0.9rem;
+        margin-bottom: 0.9rem;
+    }
+
+    .contact-team-section,
+    .network-section {
+        padding: 4rem 0;
+    }
+
+    .contact-welcome-box {
+        margin-top: -1.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .contact-team-grid,
+    .network-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-team-grid .team-member-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .official-details-card {
+        padding: 1.85rem 1.4rem;
+    }
+
+    .official-detail-row {
+        padding: 0.85rem 0.9rem;
+    }
+
+    .network-card {
+        padding: 1.85rem 1.5rem;
+    }
+
+    .contact-form {
+        padding: 2rem 1.4rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero.contact {
+        padding: 6.25rem 0 2.75rem;
+    }
+
+    .hero.contact .hero-bg img.banner-mb {
+        object-position: center 35%;
+    }
+
+    .hero-btns--contact {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.7rem;
+        margin-bottom: 1.25rem;
+        width: 100%;
+    }
+
+    .hero-btns--contact .btn {
+        width: 100%;
+        padding: 0.82rem 0.9rem;
+        font-size: 0.9rem;
+        gap: 0.45rem;
+    }
+
+    .hero-btns--contact .hero-enquiry-btn {
+        grid-column: 1 / -1;
+        padding: 0.78rem 1rem;
+    }
+
+    .hero-quick-meta {
+        gap: 0.45rem;
+    }
+
+    .hero-meta-pill {
+        font-size: 0.76rem;
+        padding: 0.36rem 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-member-card {
+        padding: 1.65rem 1.25rem;
+    }
+
+    .team-action-btn--compact {
+        font-size: 0.76rem;
+        padding: 0.68rem 0.35rem;
+        gap: 0.3rem;
+    }
+
+    .gstin-pill {
+        font-size: 0.82rem;
+    }
+
+    .map-actions .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 350px) {
+    .team-phone-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-action-btn--compact {
+        justify-content: flex-start;
+        padding: 0.7rem 0.9rem;
+        font-size: 0.88rem;
+        gap: 0.55rem;
+    }
+}
